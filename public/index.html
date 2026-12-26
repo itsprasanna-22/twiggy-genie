@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Twiggy Genie</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#faf7f2;color:#222}
+header{padding:12px 20px;background:#e8590c;color:#fff;font-weight:700;display:flex;justify-content:space-between}
+main{display:grid;grid-template-columns:1fr 320px;gap:16px;max-width:1100px;margin:16px auto;padding:0 16px}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+.box{background:#fff;border:1px solid #eadfd2;border-radius:12px;padding:14px}
+#log{height:65vh;overflow:auto;display:flex;flex-direction:column;gap:8px}
+.msg{padding:8px 12px;border-radius:12px;white-space:pre-wrap;max-width:85%}.user{align-self:flex-end;background:#ffe8d9}.bot{background:#f3f3f3}
+details{font-size:12px;color:#666}pre{white-space:pre-wrap;word-break:break-all;max-height:160px;overflow:auto;background:#f8f8f8;padding:6px}
+form{display:flex;gap:8px;margin-top:10px}input,select{padding:9px;border:1px solid #d8ccc0;border-radius:8px;font:inherit;min-width:0}
+input.grow{flex:1}button{padding:9px 14px;border:0;border-radius:8px;background:#e8590c;color:#fff;font:inherit;cursor:pointer}button:disabled{opacity:.5}
+#auth{max-width:380px;margin:30px auto}#auth form{flex-direction:column}
+.row{display:flex;justify-content:space-between;gap:8px}[hidden]{display:none!important}
+</style></head><body>
+<header><span>🧞 Twiggy Genie</span><button id="logout" hidden>Log out</button></header>
+<div id="auth" class="box">
+<form id="authForm">
+<input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password (8+ chars)" minlength="8" required>
+<small>For sign up, also fill your profile:</small>
+<select name="diet"><option value="veg">Veg</option><option value="nonveg">Non-veg</option><option value="eggetarian">Eggetarian</option><option value="jain">Jain</option></select>
+<input name="allergens" placeholder="Allergens, comma separated">
+<select name="city"><option>Bengaluru</option><option>Hyderabad</option><option>Mumbai</option><option>Delhi</option><option>Pune</option><option>Chennai</option></select>
+<input name="address" placeholder="Delivery address"><input name="budget" type="number" value="500" min="1">
+<button value="login">Log in</button><button value="signup">Sign up</button><small id="err"></small>
+</form></div>
+<main id="app" hidden>
+<section class="box"><div id="log"></div>
+<form id="chat"><input class="grow" id="text" placeholder="Something spicy under ₹300 in 30 minutes…" autocomplete="off" maxlength="1000"><button type="button" id="mic" title="Speak">🎤</button><button id="send">Send</button></form>
+<label><small><input type="checkbox" id="speak"> Read replies aloud</small></label></section>
+<aside class="box"><b>Cart</b><div id="cart"></div><hr><b>Orders (live)</b><div id="orders"></div></aside>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let token = null; try { token = sessionStorage.getItem("t"); } catch {}
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const api = (path, opts = {}) => fetch("/api" + path, { ...opts, headers: { "Content-Type": "application/json", Authorization: "Bearer " + token } });
+async function stream(res, onEvent) {
+  const reader = res.body.getReader(), dec = new TextDecoder(); let buf = "";
+  for (;;) {
+    const { value, done } = await reader.read(); if (done) return;
+    buf += dec.decode(value, { stream: true });
+    const parts = buf.split("\n\n"); buf = parts.pop();
+    for (const p of parts) if (p.startsWith("data: ")) onEvent(JSON.parse(p.slice(6)));
+  }
+}
+function renderCart(c) {
+  const box = $("cart"); box.textContent = "";
+  if (!c.items.length) return box.append(el("div", "", "Empty"));
+  box.append(el("div", "", c.restaurant_name));
+  for (const i of c.items) { const r = el("div", "row"); r.append(el("span", "", `${i.quantity} × ${i.name}`), el("span", "", "₹" + i.line_total)); box.append(r); }
+  box.append(el("b", "", `Total ₹${c.total} · ~${c.eta_minutes} min`));
+}
+const orders = new Map();
+function renderOrder(o) {
+  orders.set(o.order_id, o.status); $("orders").textContent = "";
+  for (const [id, s] of orders) $("orders").append(el("div", "", `${id.slice(0, 10)}: ${s}`));
+}
+async function events() {
+  try { await stream(await api("/events"), (o) => { renderOrder(o); add("bot", `Order ${o.order_id.slice(0, 10)} is now ${o.status.replaceAll("_", " ")}`); }); } catch {}
+  if (token) setTimeout(events, 3000);
+}
+function add(cls, text) { const m = el("div", "msg " + cls, text); $("log").append(m); $("log").scrollTop = 1e9; return m; }
+async function start() {
+  const res = await api("/cart"); if (!res.ok) return logout();
+  $("auth").hidden = true; $("app").hidden = false; $("logout").hidden = false; renderCart(await res.json()); events();
+}
+function logout() { token = null; try { sessionStorage.removeItem("t"); } catch {} $("auth").hidden = false; $("app").hidden = true; $("logout").hidden = true; }
+$("logout").onclick = () => { logout(); location.reload(); };
+$("authForm").onsubmit = async (e) => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target)), mode = e.submitter.value;
+  const body = { email: f.email, password: f.password };
+  if (mode === "signup") body.profile = { diet: f.diet, city: f.city, address: f.address, budget: Number(f.budget), allergens: f.allergens.split(",").map((s) => s.trim()).filter(Boolean) };
+  const res = await fetch("/api/" + mode, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const j = await res.json(); if (!res.ok) return void ($("err").textContent = j.error);
+  token = j.token; try { sessionStorage.setItem("t", token); } catch {} start();
+};
+$("chat").onsubmit = async (e) => {
+  e.preventDefault();
+  const message = $("text").value.trim(); if (!message || $("send").disabled) return;
+  $("text").value = ""; $("send").disabled = true; add("user", message);
+  let bot = null, full = "", last = null;
+  try {
+    const res = await api("/chat", { method: "POST", body: JSON.stringify({ message }) });
+    if (!res.ok) throw new Error((await res.json()).error);
+    await stream(res, (ev) => {
+      if (ev.type === "text") { bot ??= add("bot", ""); bot.textContent += ev.delta; full += ev.delta; }
+      if (ev.type === "tool") { last = el("details"); last.append(el("summary", "", "🔧 " + ev.name), el("pre", "", JSON.stringify(ev.args))); $("log").append(last); bot = null; }
+      if (ev.type === "tool_result") { last.firstChild.textContent += ev.ok ? " ✓" : " ✗"; last.append(el("pre", "", ev.result)); }
+      if (ev.type === "error") add("bot", ev.message);
+      if (ev.type === "done") renderCart(ev.cart);
+      $("log").scrollTop = 1e9;
+    });
+    if ($("speak").checked && full) speechSynthesis.speak(Object.assign(new SpeechSynthesisUtterance(full), { lang: "en-IN" }));
+  } catch (err) { add("bot", err.message); }
+  $("send").disabled = false;
+};
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (!SR) $("mic").hidden = true;
+else $("mic").onclick = () => { const r = new SR(); r.lang = "en-IN"; r.onresult = (e) => { $("text").value = e.results[0][0].transcript; $("chat").requestSubmit(); }; r.start(); };
+if (token) start();
+</script></body></html>

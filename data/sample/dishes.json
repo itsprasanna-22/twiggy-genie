@@ -1,0 +1,2066 @@
+[
+ {
+  "id": "R00D0",
+  "restaurant_id": "R00",
+  "name": "Paneer Tikka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 260,
+  "rating": 4.6
+ },
+ {
+  "id": "R00D1",
+  "restaurant_id": "R00",
+  "name": "Jain Dal Tadka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 190,
+  "rating": 4.5
+ },
+ {
+  "id": "R00D2",
+  "restaurant_id": "R00",
+  "name": "Chicken Chettinad",
+  "cuisine": "North Indian",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 320,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R00D3",
+  "restaurant_id": "R00",
+  "name": "Butter Naan",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 60,
+  "rating": 4.3
+ },
+ {
+  "id": "R00D4",
+  "restaurant_id": "R00",
+  "name": "Peanut Masala",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 150,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R00D5",
+  "restaurant_id": "R00",
+  "name": "Spicy Veg Kolhapuri",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 240,
+  "rating": 4.1
+ },
+ {
+  "id": "R01D0",
+  "restaurant_id": "R01",
+  "name": "Veg Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 220,
+  "rating": 4.6
+ },
+ {
+  "id": "R01D1",
+  "restaurant_id": "R01",
+  "name": "Chicken Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 290,
+  "rating": 4.5
+ },
+ {
+  "id": "R01D2",
+  "restaurant_id": "R01",
+  "name": "Egg Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 240,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R01D3",
+  "restaurant_id": "R01",
+  "name": "Paneer Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 270,
+  "rating": 4.3
+ },
+ {
+  "id": "R01D4",
+  "restaurant_id": "R01",
+  "name": "Mutton Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 420,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R01D5",
+  "restaurant_id": "R01",
+  "name": "Jain Veg Pulao",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 210,
+  "rating": 4.1
+ },
+ {
+  "id": "R02D0",
+  "restaurant_id": "R02",
+  "name": "Masala Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 120,
+  "rating": 4.6
+ },
+ {
+  "id": "R02D1",
+  "restaurant_id": "R02",
+  "name": "Plain Idli",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 80,
+  "rating": 4.5
+ },
+ {
+  "id": "R02D2",
+  "restaurant_id": "R02",
+  "name": "Guntur Podi Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "sesame"
+  ],
+  "price": 140,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R02D3",
+  "restaurant_id": "R02",
+  "name": "Peanut Chutney Vada",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 100,
+  "rating": 4.3
+ },
+ {
+  "id": "R02D4",
+  "restaurant_id": "R02",
+  "name": "Egg Dosa",
+  "cuisine": "South Indian",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 1,
+  "allergens": [
+   "egg"
+  ],
+  "price": 130,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R02D5",
+  "restaurant_id": "R02",
+  "name": "Filter Coffee",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 50,
+  "rating": 4.1
+ },
+ {
+  "id": "R03D0",
+  "restaurant_id": "R03",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 180,
+  "rating": 4.6
+ },
+ {
+  "id": "R03D1",
+  "restaurant_id": "R03",
+  "name": "Schezwan Fried Rice",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 200,
+  "rating": 4.5
+ },
+ {
+  "id": "R03D2",
+  "restaurant_id": "R03",
+  "name": "Chilli Chicken",
+  "cuisine": "Chinese",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 280,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R03D3",
+  "restaurant_id": "R03",
+  "name": "Kung Pao Veg",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts",
+   "soy"
+  ],
+  "price": 230,
+  "rating": 4.3
+ },
+ {
+  "id": "R03D4",
+  "restaurant_id": "R03",
+  "name": "Gobi Manchurian",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 170,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R03D5",
+  "restaurant_id": "R03",
+  "name": "Sweet Corn Soup",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 110,
+  "rating": 4.1
+ },
+ {
+  "id": "R10D0",
+  "restaurant_id": "R10",
+  "name": "Paneer Tikka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 260,
+  "rating": 4.6
+ },
+ {
+  "id": "R10D1",
+  "restaurant_id": "R10",
+  "name": "Jain Dal Tadka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 190,
+  "rating": 4.5
+ },
+ {
+  "id": "R10D2",
+  "restaurant_id": "R10",
+  "name": "Chicken Chettinad",
+  "cuisine": "North Indian",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 320,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R10D3",
+  "restaurant_id": "R10",
+  "name": "Butter Naan",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 60,
+  "rating": 4.3
+ },
+ {
+  "id": "R10D4",
+  "restaurant_id": "R10",
+  "name": "Peanut Masala",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 150,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R10D5",
+  "restaurant_id": "R10",
+  "name": "Spicy Veg Kolhapuri",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 240,
+  "rating": 4.1
+ },
+ {
+  "id": "R11D0",
+  "restaurant_id": "R11",
+  "name": "Veg Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 220,
+  "rating": 4.6
+ },
+ {
+  "id": "R11D1",
+  "restaurant_id": "R11",
+  "name": "Chicken Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 290,
+  "rating": 4.5
+ },
+ {
+  "id": "R11D2",
+  "restaurant_id": "R11",
+  "name": "Egg Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 240,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R11D3",
+  "restaurant_id": "R11",
+  "name": "Paneer Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 270,
+  "rating": 4.3
+ },
+ {
+  "id": "R11D4",
+  "restaurant_id": "R11",
+  "name": "Mutton Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 420,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R11D5",
+  "restaurant_id": "R11",
+  "name": "Jain Veg Pulao",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 210,
+  "rating": 4.1
+ },
+ {
+  "id": "R12D0",
+  "restaurant_id": "R12",
+  "name": "Masala Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 120,
+  "rating": 4.6
+ },
+ {
+  "id": "R12D1",
+  "restaurant_id": "R12",
+  "name": "Plain Idli",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 80,
+  "rating": 4.5
+ },
+ {
+  "id": "R12D2",
+  "restaurant_id": "R12",
+  "name": "Guntur Podi Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "sesame"
+  ],
+  "price": 140,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R12D3",
+  "restaurant_id": "R12",
+  "name": "Peanut Chutney Vada",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 100,
+  "rating": 4.3
+ },
+ {
+  "id": "R12D4",
+  "restaurant_id": "R12",
+  "name": "Egg Dosa",
+  "cuisine": "South Indian",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 1,
+  "allergens": [
+   "egg"
+  ],
+  "price": 130,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R12D5",
+  "restaurant_id": "R12",
+  "name": "Filter Coffee",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 50,
+  "rating": 4.1
+ },
+ {
+  "id": "R13D0",
+  "restaurant_id": "R13",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 180,
+  "rating": 4.6
+ },
+ {
+  "id": "R13D1",
+  "restaurant_id": "R13",
+  "name": "Schezwan Fried Rice",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 200,
+  "rating": 4.5
+ },
+ {
+  "id": "R13D2",
+  "restaurant_id": "R13",
+  "name": "Chilli Chicken",
+  "cuisine": "Chinese",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 280,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R13D3",
+  "restaurant_id": "R13",
+  "name": "Kung Pao Veg",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts",
+   "soy"
+  ],
+  "price": 230,
+  "rating": 4.3
+ },
+ {
+  "id": "R13D4",
+  "restaurant_id": "R13",
+  "name": "Gobi Manchurian",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 170,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R13D5",
+  "restaurant_id": "R13",
+  "name": "Sweet Corn Soup",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 110,
+  "rating": 4.1
+ },
+ {
+  "id": "R20D0",
+  "restaurant_id": "R20",
+  "name": "Paneer Tikka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 260,
+  "rating": 4.6
+ },
+ {
+  "id": "R20D1",
+  "restaurant_id": "R20",
+  "name": "Jain Dal Tadka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 190,
+  "rating": 4.5
+ },
+ {
+  "id": "R20D2",
+  "restaurant_id": "R20",
+  "name": "Chicken Chettinad",
+  "cuisine": "North Indian",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 320,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R20D3",
+  "restaurant_id": "R20",
+  "name": "Butter Naan",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 60,
+  "rating": 4.3
+ },
+ {
+  "id": "R20D4",
+  "restaurant_id": "R20",
+  "name": "Peanut Masala",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 150,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R20D5",
+  "restaurant_id": "R20",
+  "name": "Spicy Veg Kolhapuri",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 240,
+  "rating": 4.1
+ },
+ {
+  "id": "R21D0",
+  "restaurant_id": "R21",
+  "name": "Veg Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 220,
+  "rating": 4.6
+ },
+ {
+  "id": "R21D1",
+  "restaurant_id": "R21",
+  "name": "Chicken Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 290,
+  "rating": 4.5
+ },
+ {
+  "id": "R21D2",
+  "restaurant_id": "R21",
+  "name": "Egg Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 240,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R21D3",
+  "restaurant_id": "R21",
+  "name": "Paneer Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 270,
+  "rating": 4.3
+ },
+ {
+  "id": "R21D4",
+  "restaurant_id": "R21",
+  "name": "Mutton Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 420,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R21D5",
+  "restaurant_id": "R21",
+  "name": "Jain Veg Pulao",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 210,
+  "rating": 4.1
+ },
+ {
+  "id": "R22D0",
+  "restaurant_id": "R22",
+  "name": "Masala Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 120,
+  "rating": 4.6
+ },
+ {
+  "id": "R22D1",
+  "restaurant_id": "R22",
+  "name": "Plain Idli",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 80,
+  "rating": 4.5
+ },
+ {
+  "id": "R22D2",
+  "restaurant_id": "R22",
+  "name": "Guntur Podi Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "sesame"
+  ],
+  "price": 140,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R22D3",
+  "restaurant_id": "R22",
+  "name": "Peanut Chutney Vada",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 100,
+  "rating": 4.3
+ },
+ {
+  "id": "R22D4",
+  "restaurant_id": "R22",
+  "name": "Egg Dosa",
+  "cuisine": "South Indian",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 1,
+  "allergens": [
+   "egg"
+  ],
+  "price": 130,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R22D5",
+  "restaurant_id": "R22",
+  "name": "Filter Coffee",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 50,
+  "rating": 4.1
+ },
+ {
+  "id": "R23D0",
+  "restaurant_id": "R23",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 180,
+  "rating": 4.6
+ },
+ {
+  "id": "R23D1",
+  "restaurant_id": "R23",
+  "name": "Schezwan Fried Rice",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 200,
+  "rating": 4.5
+ },
+ {
+  "id": "R23D2",
+  "restaurant_id": "R23",
+  "name": "Chilli Chicken",
+  "cuisine": "Chinese",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 280,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R23D3",
+  "restaurant_id": "R23",
+  "name": "Kung Pao Veg",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts",
+   "soy"
+  ],
+  "price": 230,
+  "rating": 4.3
+ },
+ {
+  "id": "R23D4",
+  "restaurant_id": "R23",
+  "name": "Gobi Manchurian",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 170,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R23D5",
+  "restaurant_id": "R23",
+  "name": "Sweet Corn Soup",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 110,
+  "rating": 4.1
+ },
+ {
+  "id": "R30D0",
+  "restaurant_id": "R30",
+  "name": "Paneer Tikka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 260,
+  "rating": 4.6
+ },
+ {
+  "id": "R30D1",
+  "restaurant_id": "R30",
+  "name": "Jain Dal Tadka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 190,
+  "rating": 4.5
+ },
+ {
+  "id": "R30D2",
+  "restaurant_id": "R30",
+  "name": "Chicken Chettinad",
+  "cuisine": "North Indian",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 320,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R30D3",
+  "restaurant_id": "R30",
+  "name": "Butter Naan",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 60,
+  "rating": 4.3
+ },
+ {
+  "id": "R30D4",
+  "restaurant_id": "R30",
+  "name": "Peanut Masala",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 150,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R30D5",
+  "restaurant_id": "R30",
+  "name": "Spicy Veg Kolhapuri",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 240,
+  "rating": 4.1
+ },
+ {
+  "id": "R31D0",
+  "restaurant_id": "R31",
+  "name": "Veg Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 220,
+  "rating": 4.6
+ },
+ {
+  "id": "R31D1",
+  "restaurant_id": "R31",
+  "name": "Chicken Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 290,
+  "rating": 4.5
+ },
+ {
+  "id": "R31D2",
+  "restaurant_id": "R31",
+  "name": "Egg Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 240,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R31D3",
+  "restaurant_id": "R31",
+  "name": "Paneer Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 270,
+  "rating": 4.3
+ },
+ {
+  "id": "R31D4",
+  "restaurant_id": "R31",
+  "name": "Mutton Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 420,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R31D5",
+  "restaurant_id": "R31",
+  "name": "Jain Veg Pulao",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 210,
+  "rating": 4.1
+ },
+ {
+  "id": "R32D0",
+  "restaurant_id": "R32",
+  "name": "Masala Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 120,
+  "rating": 4.6
+ },
+ {
+  "id": "R32D1",
+  "restaurant_id": "R32",
+  "name": "Plain Idli",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 80,
+  "rating": 4.5
+ },
+ {
+  "id": "R32D2",
+  "restaurant_id": "R32",
+  "name": "Guntur Podi Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "sesame"
+  ],
+  "price": 140,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R32D3",
+  "restaurant_id": "R32",
+  "name": "Peanut Chutney Vada",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 100,
+  "rating": 4.3
+ },
+ {
+  "id": "R32D4",
+  "restaurant_id": "R32",
+  "name": "Egg Dosa",
+  "cuisine": "South Indian",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 1,
+  "allergens": [
+   "egg"
+  ],
+  "price": 130,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R32D5",
+  "restaurant_id": "R32",
+  "name": "Filter Coffee",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 50,
+  "rating": 4.1
+ },
+ {
+  "id": "R33D0",
+  "restaurant_id": "R33",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 180,
+  "rating": 4.6
+ },
+ {
+  "id": "R33D1",
+  "restaurant_id": "R33",
+  "name": "Schezwan Fried Rice",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 200,
+  "rating": 4.5
+ },
+ {
+  "id": "R33D2",
+  "restaurant_id": "R33",
+  "name": "Chilli Chicken",
+  "cuisine": "Chinese",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 280,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R33D3",
+  "restaurant_id": "R33",
+  "name": "Kung Pao Veg",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts",
+   "soy"
+  ],
+  "price": 230,
+  "rating": 4.3
+ },
+ {
+  "id": "R33D4",
+  "restaurant_id": "R33",
+  "name": "Gobi Manchurian",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 170,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R33D5",
+  "restaurant_id": "R33",
+  "name": "Sweet Corn Soup",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 110,
+  "rating": 4.1
+ },
+ {
+  "id": "R40D0",
+  "restaurant_id": "R40",
+  "name": "Paneer Tikka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 260,
+  "rating": 4.6
+ },
+ {
+  "id": "R40D1",
+  "restaurant_id": "R40",
+  "name": "Jain Dal Tadka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 190,
+  "rating": 4.5
+ },
+ {
+  "id": "R40D2",
+  "restaurant_id": "R40",
+  "name": "Chicken Chettinad",
+  "cuisine": "North Indian",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 320,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R40D3",
+  "restaurant_id": "R40",
+  "name": "Butter Naan",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 60,
+  "rating": 4.3
+ },
+ {
+  "id": "R40D4",
+  "restaurant_id": "R40",
+  "name": "Peanut Masala",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 150,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R40D5",
+  "restaurant_id": "R40",
+  "name": "Spicy Veg Kolhapuri",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 240,
+  "rating": 4.1
+ },
+ {
+  "id": "R41D0",
+  "restaurant_id": "R41",
+  "name": "Veg Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 220,
+  "rating": 4.6
+ },
+ {
+  "id": "R41D1",
+  "restaurant_id": "R41",
+  "name": "Chicken Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 290,
+  "rating": 4.5
+ },
+ {
+  "id": "R41D2",
+  "restaurant_id": "R41",
+  "name": "Egg Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 240,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R41D3",
+  "restaurant_id": "R41",
+  "name": "Paneer Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 270,
+  "rating": 4.3
+ },
+ {
+  "id": "R41D4",
+  "restaurant_id": "R41",
+  "name": "Mutton Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 420,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R41D5",
+  "restaurant_id": "R41",
+  "name": "Jain Veg Pulao",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 210,
+  "rating": 4.1
+ },
+ {
+  "id": "R42D0",
+  "restaurant_id": "R42",
+  "name": "Masala Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 120,
+  "rating": 4.6
+ },
+ {
+  "id": "R42D1",
+  "restaurant_id": "R42",
+  "name": "Plain Idli",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 80,
+  "rating": 4.5
+ },
+ {
+  "id": "R42D2",
+  "restaurant_id": "R42",
+  "name": "Guntur Podi Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "sesame"
+  ],
+  "price": 140,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R42D3",
+  "restaurant_id": "R42",
+  "name": "Peanut Chutney Vada",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 100,
+  "rating": 4.3
+ },
+ {
+  "id": "R42D4",
+  "restaurant_id": "R42",
+  "name": "Egg Dosa",
+  "cuisine": "South Indian",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 1,
+  "allergens": [
+   "egg"
+  ],
+  "price": 130,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R42D5",
+  "restaurant_id": "R42",
+  "name": "Filter Coffee",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 50,
+  "rating": 4.1
+ },
+ {
+  "id": "R43D0",
+  "restaurant_id": "R43",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 180,
+  "rating": 4.6
+ },
+ {
+  "id": "R43D1",
+  "restaurant_id": "R43",
+  "name": "Schezwan Fried Rice",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 200,
+  "rating": 4.5
+ },
+ {
+  "id": "R43D2",
+  "restaurant_id": "R43",
+  "name": "Chilli Chicken",
+  "cuisine": "Chinese",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 280,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R43D3",
+  "restaurant_id": "R43",
+  "name": "Kung Pao Veg",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts",
+   "soy"
+  ],
+  "price": 230,
+  "rating": 4.3
+ },
+ {
+  "id": "R43D4",
+  "restaurant_id": "R43",
+  "name": "Gobi Manchurian",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 170,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R43D5",
+  "restaurant_id": "R43",
+  "name": "Sweet Corn Soup",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 110,
+  "rating": 4.1
+ },
+ {
+  "id": "R50D0",
+  "restaurant_id": "R50",
+  "name": "Paneer Tikka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 260,
+  "rating": 4.6
+ },
+ {
+  "id": "R50D1",
+  "restaurant_id": "R50",
+  "name": "Jain Dal Tadka",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 190,
+  "rating": 4.5
+ },
+ {
+  "id": "R50D2",
+  "restaurant_id": "R50",
+  "name": "Chicken Chettinad",
+  "cuisine": "North Indian",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 320,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R50D3",
+  "restaurant_id": "R50",
+  "name": "Butter Naan",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 60,
+  "rating": 4.3
+ },
+ {
+  "id": "R50D4",
+  "restaurant_id": "R50",
+  "name": "Peanut Masala",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 150,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R50D5",
+  "restaurant_id": "R50",
+  "name": "Spicy Veg Kolhapuri",
+  "cuisine": "North Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 240,
+  "rating": 4.1
+ },
+ {
+  "id": "R51D0",
+  "restaurant_id": "R51",
+  "name": "Veg Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 220,
+  "rating": 4.6
+ },
+ {
+  "id": "R51D1",
+  "restaurant_id": "R51",
+  "name": "Chicken Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 290,
+  "rating": 4.5
+ },
+ {
+  "id": "R51D2",
+  "restaurant_id": "R51",
+  "name": "Egg Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 240,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R51D3",
+  "restaurant_id": "R51",
+  "name": "Paneer Biryani",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 270,
+  "rating": 4.3
+ },
+ {
+  "id": "R51D4",
+  "restaurant_id": "R51",
+  "name": "Mutton Biryani",
+  "cuisine": "Biryani",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 420,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R51D5",
+  "restaurant_id": "R51",
+  "name": "Jain Veg Pulao",
+  "cuisine": "Biryani",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 210,
+  "rating": 4.1
+ },
+ {
+  "id": "R52D0",
+  "restaurant_id": "R52",
+  "name": "Masala Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 120,
+  "rating": 4.6
+ },
+ {
+  "id": "R52D1",
+  "restaurant_id": "R52",
+  "name": "Plain Idli",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 80,
+  "rating": 4.5
+ },
+ {
+  "id": "R52D2",
+  "restaurant_id": "R52",
+  "name": "Guntur Podi Dosa",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "sesame"
+  ],
+  "price": 140,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R52D3",
+  "restaurant_id": "R52",
+  "name": "Peanut Chutney Vada",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanuts"
+  ],
+  "price": 100,
+  "rating": 4.3
+ },
+ {
+  "id": "R52D4",
+  "restaurant_id": "R52",
+  "name": "Egg Dosa",
+  "cuisine": "South Indian",
+  "veg": false,
+  "contains_egg": true,
+  "jain_friendly": false,
+  "spice_level": 1,
+  "allergens": [
+   "egg"
+  ],
+  "price": 130,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R52D5",
+  "restaurant_id": "R52",
+  "name": "Filter Coffee",
+  "cuisine": "South Indian",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 50,
+  "rating": 4.1
+ },
+ {
+  "id": "R53D0",
+  "restaurant_id": "R53",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 180,
+  "rating": 4.6
+ },
+ {
+  "id": "R53D1",
+  "restaurant_id": "R53",
+  "name": "Schezwan Fried Rice",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 200,
+  "rating": 4.5
+ },
+ {
+  "id": "R53D2",
+  "restaurant_id": "R53",
+  "name": "Chilli Chicken",
+  "cuisine": "Chinese",
+  "veg": false,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy"
+  ],
+  "price": 280,
+  "rating": 4.3999999999999995
+ },
+ {
+  "id": "R53D3",
+  "restaurant_id": "R53",
+  "name": "Kung Pao Veg",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanuts",
+   "soy"
+  ],
+  "price": 230,
+  "rating": 4.3
+ },
+ {
+  "id": "R53D4",
+  "restaurant_id": "R53",
+  "name": "Gobi Manchurian",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "price": 170,
+  "rating": 4.199999999999999
+ },
+ {
+  "id": "R53D5",
+  "restaurant_id": "R53",
+  "name": "Sweet Corn Soup",
+  "cuisine": "Chinese",
+  "veg": true,
+  "contains_egg": false,
+  "jain_friendly": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 110,
+  "rating": 4.1
+ }
+]
