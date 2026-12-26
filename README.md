@@ -61,7 +61,11 @@ The runner uses the 40 intents in `data/intents.json`. When Genie shows a previe
 
 ## Eval results
 
-Not run yet. Run `npm run eval` with an API key and paste `evals/RESULTS.md` here.
+Live app: https://twiggy-genie-
+rrf9.onrender.com
+
+openai/gpt-oss-20b, first 26 of the 40 intents: 22 passed, 0 constraint violations. Failed: 4, 5, 15, 16, 20. Full table in evals/RESULTS.md.
+
 
 Some intents ask for things the v1 data does not have in that city (for example no biryani of the requested kind in Pune, and no tree-nut-free dessert in Mumbai). Refusing is right there, but the runner still counts intents 5, 29 and such dessert cases as failures, so read them by hand.
 
